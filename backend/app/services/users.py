@@ -5,8 +5,8 @@ from fastapi import Depends, Header
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from core.db import get_session
-from models import User
+from backend.app.core.db import get_session
+from backend.app.models.models import User
 
 
 def read_telegram_user(init_data: str) -> tuple[int, str | None]:
